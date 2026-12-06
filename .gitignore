@@ -1,2 +1,6 @@
 .idea
 .vscode
+
+# Local build-local.sh caches and outputs
+/.local-build/
+/ModI18N-*.mod.zip
